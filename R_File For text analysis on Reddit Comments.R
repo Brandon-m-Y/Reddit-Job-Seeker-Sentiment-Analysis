@@ -1,9 +1,10 @@
-install.packages(c("tm", "dplyr", "readr", "SnowballC", "lsa"))
+install.packages(c("tm", "dplyr", "readr", "SnowballC", "lsa", "ggplot2"))
 library(tm)
 library(dplyr)
 library(readr)
 library(SnowballC)
 library(lsa)
+library(ggplot2)
 
 # Load data
 text <- read.csv("C:\\Users\\brand\\OneDrive\\Desktop\\Documents\\Reditt Webscraping\\reddit_comments_for_R.csv")
@@ -58,12 +59,12 @@ for(i in 1:10) {
 
 #######################################
 
-# install.packages(c("text2vec", "caret", "ROCR", "tidyverse"))
-# library(tidyverse)
-# library(text2vec)
-# library(caret)
-# library(ROCR)
-# library(glmnet)
+install.packages(c("text2vec", "caret", "ROCR", "tidyverse"))
+library(tidyverse)
+library(text2vec)
+library(caret)
+library(ROCR)
+library(glmnet)
 
 
 data <- read.csv("C:\\Users\\brand\\OneDrive\\Desktop\\Documents\\Reditt Webscraping\\reddit_comments_for_R.csv")
